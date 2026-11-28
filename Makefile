@@ -1,4 +1,4 @@
-VERSION:=1.100.0
+VERSION:=1.100.1
 BASE_IMG_TAG:=${VERSION}-bookworm
 
 build-ci:
